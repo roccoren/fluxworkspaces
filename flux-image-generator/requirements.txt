@@ -1,0 +1,16 @@
+# Core dependencies (multi-provider: bfl / azure)
+# For bfl provider: minimal stack (httpx + Pillow + CLI tools)
+# For azure provider: httpx direct REST usage (azure-ai-inference optional if you prefer official SDK abstractions)
+#
+# Optional (uncomment if you want token-based auth instead of api-key):
+# azure-identity>=1.17.0
+#
+# If you want to experiment with Azure AI Inference SDK (not required for current implementation):
+# azure-ai-inference>=1.0.0b6
+
+Pillow>=10.0.0
+httpx>=0.25.0
+python-dotenv>=1.0.0
+click>=8.1.0
+tqdm>=4.66.0
+colorama>=0.4.6
